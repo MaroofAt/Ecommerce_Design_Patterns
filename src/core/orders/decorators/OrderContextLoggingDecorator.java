@@ -55,6 +55,7 @@ public class OrderContextLoggingDecorator extends OrderContextDecorator{
             result = "Succeed";
         }catch (OrderStateException e){
             result = "Failed";
+            throw e;
         }finally {
             LogsIO.write_to(this.logsFileName, msgln(" :"+result));
         }
@@ -70,6 +71,7 @@ public class OrderContextLoggingDecorator extends OrderContextDecorator{
             result = "Succeed";
         }catch (OrderStateException e){
             result = "Failed";
+            throw e;
         }finally {
             LogsIO.write_to(this.logsFileName, msgln(" :"+result));
         }
@@ -85,6 +87,7 @@ public class OrderContextLoggingDecorator extends OrderContextDecorator{
             result = "Succeed";
         }catch (OrderStateException e){
             result = "Failed";
+            throw e;
         }finally {
             LogsIO.write_to(this.logsFileName, msgln(" :"+result));
         }
@@ -100,6 +103,7 @@ public class OrderContextLoggingDecorator extends OrderContextDecorator{
             result = "Succeed";
         }catch (OrderStateException e){
             result = "Failed";
+            throw e;
         }finally {
             LogsIO.write_to(this.logsFileName, msgln(" :"+result));
         }
