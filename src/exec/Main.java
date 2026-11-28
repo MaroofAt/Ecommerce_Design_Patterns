@@ -134,23 +134,24 @@ public class Main {
     public static void state_strategy_test(){
         OrderContext order = new OrderContext(new CardPayment(), 20000);
         try {
-            print(order.getState().getClass().getName());
+            print(order.getState().getClass().getSimpleName());
             order.pay();
-            print(order.getState().getClass().getName());
+            print(order.getState().getClass().getSimpleName());
             order.ship();
-            print(order.getState().getClass().getName());
+            print(order.getState().getClass().getSimpleName());
             order.deliver();
-            print(order.getState().getClass().getName());
+            print(order.getState().getClass().getSimpleName());
         }catch (Exception e){
             e.printStackTrace();
         }
         print("------------------------------------------");
         try{
             order = new OrderContext(new CashOnDelivery(), 50000);
-            print(order.getState().getClass().getName());
+            print(order.getState().getClass().getSimpleName());
             order.pay();
-            print(order.getState().getClass().getName());
+            print(order.getState().getClass().getSimpleName());
             order.cancel();
+            print(order.getState().getClass().getSimpleName());
             order.pay();
         }catch (OrderStateException|PaymentException e){
             try{
